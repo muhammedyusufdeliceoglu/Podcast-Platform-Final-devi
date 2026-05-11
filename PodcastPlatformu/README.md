@@ -1,4 +1,4 @@
-# PodWave - Türkçe Podcast Platformu
+# Podcast Platformu Final Proje Ödevi
 
 Türkçe podcast içeriklerini listeleyen, detay sayfaları ve yönetim paneli sunan bir web uygulaması.
 
