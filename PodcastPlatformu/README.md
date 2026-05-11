@@ -18,10 +18,7 @@ Türkçe podcast içeriklerini listeleyen, detay sayfaları ve yönetim paneli s
 
 ### 2. Projeyi İndir
 
-```bash
-git clone https://github.com/kullanici/podwave.git
-cd podwave
-```
+
 
 ### 3. Sunucuyu Başlat
 
@@ -53,7 +50,7 @@ $pdo = new PDO('mysql:host=localhost;dbname=podwave;charset=utf8mb4', 'kullanici
 ## Dosya Yapısı
 
 ```
-podwave/
+podcast/
 ├── index.php           → Ana sayfa
 ├── podcasts.php        → Podcast listeleme
 ├── podcast-detail.php  → Podcast detay sayfası
